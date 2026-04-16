@@ -61,7 +61,7 @@ services:
       - es-data:/usr/share/elasticsearch/data
 
   execute-migrate-all:
-    container_name: execute_migrate_all
+    container_name: execute_migrate_all_om
     image: docker.getcollate.io/openmetadata/server:1.12.4
     command: "./bootstrap/openmetadata-ops.sh migrate"
     environment:
